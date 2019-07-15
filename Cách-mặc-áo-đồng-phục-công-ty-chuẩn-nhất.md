@@ -23,7 +23,7 @@ Như đã nói ở trên thì chiếc áo thun đồng phục công ty muốn đ
 * Vai áo: Trong thời trang thì vai áo đóng một vai trò hết sức quan trọng, bởi lẽ vai của mỗi người là khác nhau. Do đó phần nối vai áo và tay áo phải nằm ở chính giữa vai, thấp hơn hoặc cao hơn sẽ không phù hợp. Một giải pháp thoả mãn đó là sử dụng những chiếc áo thun đồng phục công ty với phần tay áo raglan.
 * Khi kết hợp áo thun đồng phục công ty thì bạn có thể lựa chọn những trang phục và phụ kiện có tính khỏe khoắn, năng động như quần jeans, quần âu đối với nam hoặc váy đối với nữ. 
 
-Hi vọng những chia sẻ trên đây của chúng tôi sẽ hữu ích với bạn. Nếu có nhu cầu may [áo công ty](https://www.bici.vn/c/dong-phuc-cong-ty/), áo thun đồng phục thì hãy liên hệ ngay với chúng tôi nhé. Chúng tôi luôn sẵn sàng được phục vụ bạn.
+Hi vọng những chia sẻ trên đây của chúng tôi sẽ hữu ích với bạn. Nếu có nhu cầu may [**áo công ty**](https://www.bici.vn/c/dong-phuc-cong-ty/), áo thun đồng phục thì hãy liên hệ ngay với chúng tôi nhé. Chúng tôi luôn sẵn sàng được phục vụ bạn.
 
 
 
