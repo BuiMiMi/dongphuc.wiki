@@ -1,4 +1,4 @@
-Ngày nay, bên cạnh các tập thể lớp, nhóm bạn thân... áo đồng phục được biết đến như là một công cụ hữu ích cho các đơn vị kinh doanh.. Cũng chính vì thế mà các xưởng làm đồng phục tại Đà Nẵng xuất hiện ngày càng nhiều hơn. Để có thêm thông tin hữu ích cho mình, mời bạn cùng tham khảo ngay nội dung chia sẻ dưới đây nhé!
+_Ngày nay, bên cạnh các tập thể lớp, nhóm bạn thân... áo đồng phục được biết đến như là một công cụ hữu ích cho các đơn vị kinh doanh.. Cũng chính vì thế mà các xưởng [làm đồng phục tại Đà Nẵng](https://github.com/BuiMiMi/dongphuc/wiki/X%C6%B0%E1%BB%9Fng-L%C3%A0m-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-T%E1%BA%A1i-%C4%90%C3%A0-N%E1%BA%B5ng-Chuy%C3%AAn-Nghi%E1%BB%87p) xuất hiện ngày càng nhiều hơn. Để có thêm thông tin hữu ích cho mình, mời bạn cùng tham khảo ngay nội dung chia sẻ dưới đây nhé!_
 
 ## 1. May Đồng Phục Tại Đà Nẵng
 ✔ Áo thun đồng phục là những chiếc áo được thiết kế giống nhau từ chất liệu vải, về thiết kế, mẫu mã, màu sắc, kiểu dáng và cả hình in trên áo… Áo đồng phục được sử dụng cho các thành viên trong một tập thể như: doanh nghiệp, trường học, nhóm bạn, câu lạc bộ, hội nhóm, gia đình…
@@ -40,4 +40,4 @@ Ngày nay, bên cạnh các tập thể lớp, nhóm bạn thân... áo đồng 
 
 ✦ Giao hàng đúng hẹn, nhanh chóng, chất lượng đảm bảo.
 
-Nếu bạn có bất kỳ thắc mắc nào hoặc cần tư vấn may áo đồng phục Đà Nẵng, đừng ngần ngại mà hãy liên hệ ngay với Đồng Phục BiCi để được hỗ trợ chi tiết sớm nhất bạn nhé! Hotline của chúng tôi luôn sẵn sàng phục vụ bạn!
+Nếu bạn có bất kỳ thắc mắc nào hoặc cần tư vấn [may đồng phục tại đà nẵng](https://twitter.com/tramybici/status/1270570894352453638), đừng ngần ngại mà hãy liên hệ ngay với Đồng Phục BiCi để được hỗ trợ chi tiết sớm nhất bạn nhé! Hotline của chúng tôi luôn sẵn sàng phục vụ bạn!
