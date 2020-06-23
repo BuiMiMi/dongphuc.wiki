@@ -1,4 +1,4 @@
-Việc sở hữu một bộ đồng phục áo nhóm để thể hiện tính cách và khẳng định phong cách nhóm mình là rất quan trọng. Dưới đây là một số thông tin mà bạn không nên bỏ qua nếu đang có ý định may đồng phục nhóm. Cùng tìm hiểu ngay nhé!
+Việc sở hữu một bộ [đồng phục áo nhóm](https://github.com/BuiMiMi/dongphuc/wiki/%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-%C3%81o-Nh%C3%B3m---Ti%E1%BA%BFng-N%C3%B3i-C%E1%BB%A7a-H%E1%BB%99i-B%E1%BA%A1n-Th%C3%A2n) để thể hiện tính cách và khẳng định phong cách nhóm mình là rất quan trọng. Dưới đây là một số thông tin mà bạn không nên bỏ qua nếu đang có ý định may đồng phục nhóm. Cùng tìm hiểu ngay nhé!
 
 ### Sử dụng đồng phục nhóm để làm gì?
 Đồng phục nhóm được sử dụng với nhiều mục đích khác nhau tùy thuộc vào nhu cầu của từng người. Trong đó, chúng ta có thể nhắc đến một số mục đích sử dụng chính như sau:
