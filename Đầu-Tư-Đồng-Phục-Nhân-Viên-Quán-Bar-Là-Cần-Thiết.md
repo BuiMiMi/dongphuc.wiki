@@ -1,4 +1,4 @@
-Hình ảnh của đội ngũ nhân viên rất quan trọng đối với các quán bar, pub. Vậy nên việc đầu tư đồng phục nhân viên quán bar là việc cần thiết để hỗ trợ cho hoạt động kinh doanh.  
+Hình ảnh của đội ngũ nhân viên rất quan trọng đối với các quán bar, pub. Vậy nên việc đầu tư [đồng phục nhân viên quán bar](https://github.com/BuiMiMi/dongphuc/wiki/%C4%90%E1%BA%A7u-T%C6%B0-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-Nh%C3%A2n-Vi%C3%AAn-Qu%C3%A1n-Bar-L%C3%A0-C%E1%BA%A7n-Thi%E1%BA%BFt) là việc cần thiết để hỗ trợ cho hoạt động kinh doanh.  
 
 ## Đặt May Đồng Phục Quán Bar Là Điều Tất Yếu
 Khi đặt chân vào quán bar, hẳn điều đầu tiên gây ấn tượng với khách hàng chính là nhờ sự phục vụ và sự chuyên nghiệp thể hiện thông qua những bộ đồng phục nhân viên. Bộ đồng phục nhân viên quán bar bắt mắt thì sẽ ghi điểm trong mắt khách hàng. Vì thế hãy lựa chọn trang phục cho nhân viên quán bar phù hợp để tạo được một thương hiệu hoàn mỹ.
