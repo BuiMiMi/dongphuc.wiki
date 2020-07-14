@@ -1,4 +1,4 @@
-May đồng phục quán nhậu là sự đầu tư cần thiết để quảng bá hình ảnh thương hiệu cho các đơn vị kinh doanh. Đọc ngay những chai sẻ dưới đây để có thông tin hữu ích cho mình bạn nhé!
+[May đồng phục quán nhậu](https://github.com/BuiMiMi/dongphuc/wiki/Nh%E1%BB%AFng-%C4%90i%E1%BB%81u-B%E1%BA%A1n-N%C3%AAn-Bi%E1%BA%BFt-Khi-May-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-Qu%C3%A1n-Nh%E1%BA%ADu) là sự đầu tư cần thiết để quảng bá hình ảnh thương hiệu cho các đơn vị kinh doanh. Đọc ngay những chai sẻ dưới đây để có thông tin hữu ích cho mình bạn nhé!
 
 ## May Đồng Phục Quán Nhậu Có Những Lợi Ích Gì?
 * Đồng phục quán nhậu nói riêng và các loại hình đồng phục công ty khác nói chung chính là bộ mặt của một thương hiệu, giúp khách hàng ấn tượng ngay từ cái nhìn đầu tiên. Từ đó nó góp phần thúc đẩy nhận thức của khách hàng về một dịch vụ chuyên nghiệp.
