@@ -1,4 +1,4 @@
-Bạn đang cần đầu tư đồng phục quán karaoke để mang đến hình ảnh chuyên nghiệp trong mắt khách hàng và giúp mình quảng bá thương hiệu. Vậy còn chần chừ gì nữa mà không bỏ túi ngay những thông tin được mách nhỏ ở đây chứ!
+Bạn đang cần đầu tư [đồng phục quán karaoke](https://github.com/BuiMiMi/dongphuc/wiki/B%E1%BB%8F-T%C3%BAi-Th%C3%B4ng-Tin-H%E1%BB%AFu-%C3%8Dch-Khi-May-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-Qu%C3%A1n-Karaoke) để mang đến hình ảnh chuyên nghiệp trong mắt khách hàng và giúp mình quảng bá thương hiệu. Vậy còn chần chừ gì nữa mà không bỏ túi ngay những thông tin được mách nhỏ ở đây chứ!
 
 ## Lựa Chọn Đồng Phục Quán Karaoke Cần Chú Ý Gì?
 Chọn lựa áo đồng phục quán karaoke đẹp thì phải tìm một đội ngũ thiết kế giỏi
