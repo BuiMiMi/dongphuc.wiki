@@ -1,4 +1,4 @@
-Mách bạn bí quyết lựa chọn đồng phục kỷ yếu cho những album hình cuối cấp, tham khảo ngay để có thông tin hữu ích cho mình nhé!
+Mách bạn bí quyết lựa chọn [đồng phục kỷ yếu](https://github.com/BuiMiMi/dongphuc/wiki/B%C3%AD-Quy%E1%BA%BFt-Ch%E1%BB%8Dn-%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-K%E1%BB%B7-Y%E1%BA%BFu) cho những album hình cuối cấp, tham khảo ngay để có thông tin hữu ích cho mình nhé!
 
 ## Các Loại Đồng Phụp Chụp Kỷ Yếu Phổ Biến Nhất
 ✓ Trào lưu kỷ yếu xuất hiện và ngày càng trở nên quen thuộc với tất cả mọi người. Đây là một hình thức giúp lưu giữ tất cả những kỷ niệm, những giây phút tươi đẹp hay những khoảnh khắc đáng nhớ thông qua những bức hình.
